@@ -1,0 +1,51 @@
+/* index-estilos.css */
+
+/* Personalización del contenedor principal */
+main.container {
+    max-width: 1100px;
+    margin-top: 2rem;
+}
+
+/* Sombreado y bordes suaves para la tarjeta de la tabla */
+.card {
+    border: none;
+    border-radius: 12px;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+/* Efecto sutil al pasar el mouse por la tarjeta */
+.card:hover {
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1) !important;
+}
+
+/* Estilos personalizados para el encabezado de jQuery DataTables */
+#tablaUsuarios thead th {
+    background-color: #212529;
+    color: #ffffff;
+    border-bottom: 3px solid #0d6efd; /* Línea azul de Bootstrap para destacar */
+    padding: 12px;
+}
+
+/* Suavizar las filas de la tabla */
+#tablaUsuarios tbody tr {
+    transition: background-color 0.15s ease-in-out;
+}
+
+/* Color de fondo personalizado al pasar el mouse por las filas */
+#tablaUsuarios tbody tr:hover {
+    background-color: rgba(13, 110, 253, 0.05) !important;
+}
+
+/* Estilos para los buscadores y paginadores de DataTables */
+.dataTables_wrapper .dataTables_filter input {
+    border-radius: 6px;
+    border: 1px solid #ced4da;
+    padding: 4px 8px;
+    margin-left: 0.5em;
+}
+
+.dataTables_wrapper .dataTables_filter input:focus {
+    border-color: #86b7fe;
+    outline: 0;
+    box-shadow: 0 0 0 0.25rem rgba(13, 110, 253, 0.25);
+}
